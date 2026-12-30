@@ -1,8 +1,8 @@
-const CACHE = "lista-v1";
+const CACHE = "lista-v2";
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE)
-    .then(cache => cache.addAll(["./", "manifest.webmanifest", "icon-180.png", "icon-512.png"]))
+    .then(cache => cache.addAll(["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"]))
     .then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", event => event.waitUntil(self.clients.claim()));
