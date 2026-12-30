@@ -1,4 +1,4 @@
-const CACHE = "lista-v2";
+const CACHE = "lista-v3";
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE)
